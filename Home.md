@@ -117,7 +117,6 @@ Gaia Modualization
 * https://github.com/alivedise/font_size_utils
 * https://github.com/alivedise/format
 * https://github.com/alivedise/fxa_iac_client
-* https://github.com/alivedise/gaia
 * https://github.com/alivedise/gaia-component
 * https://github.com/alivedise/gaia-dev
 * https://github.com/alivedise/gaia-header
