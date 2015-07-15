@@ -67,7 +67,9 @@ Gaia Modualization
 * https://github.com/alivedise/wallpaper
 * https://github.com/alivedise/wappush
 * https://github.com/alivedise/weather-widget
+
 ## Libraries ##
+
 * https://github.com/alivedise/accessibility_helper
 * https://github.com/alivedise/achievements-service
 * https://github.com/alivedise/action_menu
